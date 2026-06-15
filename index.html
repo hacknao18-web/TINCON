@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bé học chữ và số</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floating-shapes" aria-hidden="true">
+    <span>⭐</span><span>🎈</span><span>🌈</span><span>🧸</span><span>🍭</span>
+  </div>
+
+  <header class="app-header">
+    <button class="logo" data-screen="home" aria-label="Về trang chủ">🌟 Bé Vui Học</button>
+    <nav class="top-nav" aria-label="Điều hướng chính">
+      <button data-screen="home">🏠 Trang chủ</button>
+      <button data-screen="letters">🔤 Chữ cái</button>
+      <button data-screen="numbers">🔢 Số đếm</button>
+      <button data-screen="game">🎮 Trò chơi</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="screen active home-screen">
+      <div class="hero-card">
+        <p class="eyebrow">Dành cho bé 2 tuổi</p>
+        <h1>Học chữ cái và số đếm thật vui!</h1>
+        <p class="hero-text">Bé chạm, nghe, nhìn hình minh họa và chơi trò nhận biết với màu sắc rực rỡ.</p>
+        <div class="hero-actions">
+          <button class="big-action pink" data-screen="letters">Bé học A-Z</button>
+          <button class="big-action yellow" data-screen="numbers">Bé học 1-10</button>
+          <button class="big-action blue" data-screen="game">Chơi ngay</button>
+        </div>
+      </div>
+      <div class="mascot" aria-hidden="true">🐰</div>
+    </section>
+
+    <section id="letters" class="screen lesson-screen">
+      <div class="lesson-card letter-card">
+        <div class="badge">Chữ cái</div>
+        <div id="letterDisplay" class="giant-letter">A</div>
+        <div id="letterImage" class="lesson-emoji">👕</div>
+        <h2 id="letterWord">Áo</h2>
+        <p id="letterHint">A như Áo</p>
+        <div class="controls">
+          <button id="prevLetter" class="round-button">⬅️ Trước</button>
+          <button id="speakLetter" class="round-button primary">🔊 Nghe</button>
+          <button id="nextLetter" class="round-button">Sau ➡️</button>
+        </div>
+        <button id="autoLetters" class="auto-button">▶️ Tự động phát</button>
+      </div>
+    </section>
+
+    <section id="numbers" class="screen lesson-screen">
+      <div class="lesson-card number-card">
+        <div class="badge">Số đếm</div>
+        <div id="numberDisplay" class="giant-number">1</div>
+        <h2 id="numberWord">Một</h2>
+        <div id="objectGrid" class="object-grid" aria-label="Đồ vật để bé chạm"></div>
+        <div class="controls">
+          <button id="prevNumber" class="round-button">⬅️ Trước</button>
+          <button id="speakNumber" class="round-button primary">🔊 Đếm</button>
+          <button id="nextNumber" class="round-button">Sau ➡️</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="game" class="screen game-screen">
+      <div class="game-card">
+        <div class="badge">Trò chơi</div>
+        <h2>Bé nghe và chọn đúng nhé!</h2>
+        <div class="game-mode">
+          <button id="letterGameMode" class="mode-button active">Chữ cái</button>
+          <button id="numberGameMode" class="mode-button">Số lượng</button>
+        </div>
+        <p id="gameQuestion" class="game-question">Chọn chữ A</p>
+        <button id="repeatQuestion" class="round-button primary">🔊 Nghe lại</button>
+        <div id="gameOptions" class="game-options"></div>
+        <p id="gameFeedback" class="feedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="fireworks" class="fireworks" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

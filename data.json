@@ -1,0 +1,42 @@
+﻿{
+  "letters": [
+    { "letter": "A", "word": "Áo", "emoji": "👕", "sound": "A như Áo" },
+    { "letter": "B", "word": "Bóng", "emoji": "⚽", "sound": "Bờ như Bóng" },
+    { "letter": "C", "word": "Cá", "emoji": "🐟", "sound": "Cờ như Cá" },
+    { "letter": "D", "word": "Dê", "emoji": "🐐", "sound": "Dờ như Dê" },
+    { "letter": "E", "word": "Em bé", "emoji": "👶", "sound": "E như Em bé" },
+    { "letter": "F", "word": "Hoa", "emoji": "🌸", "sound": "Chữ ép" },
+    { "letter": "G", "word": "Gấu", "emoji": "🐻", "sound": "Gờ như Gấu" },
+    { "letter": "H", "word": "Hổ", "emoji": "🐯", "sound": "Hờ như Hổ" },
+    { "letter": "I", "word": "Ít", "emoji": "☝️", "sound": "I" },
+    { "letter": "J", "word": "Kẹo", "emoji": "🍬", "sound": "Chữ giây" },
+    { "letter": "K", "word": "Kem", "emoji": "🍦", "sound": "Ca như Kem" },
+    { "letter": "L", "word": "Lá", "emoji": "🍃", "sound": "Lờ như Lá" },
+    { "letter": "M", "word": "Mèo", "emoji": "🐱", "sound": "Mờ như Mèo" },
+    { "letter": "N", "word": "Nón", "emoji": "👒", "sound": "Nờ như Nón" },
+    { "letter": "O", "word": "Ong", "emoji": "🐝", "sound": "O như Ong" },
+    { "letter": "P", "word": "Pháo", "emoji": "🎉", "sound": "Pờ như Pháo" },
+    { "letter": "Q", "word": "Quả", "emoji": "🍎", "sound": "Quờ như Quả" },
+    { "letter": "R", "word": "Rùa", "emoji": "🐢", "sound": "Rờ như Rùa" },
+    { "letter": "S", "word": "Sao", "emoji": "⭐", "sound": "Sờ như Sao" },
+    { "letter": "T", "word": "Táo", "emoji": "🍎", "sound": "Tờ như Táo" },
+    { "letter": "U", "word": "Ủng", "emoji": "🥾", "sound": "U như Ủng" },
+    { "letter": "V", "word": "Vịt", "emoji": "🦆", "sound": "Vờ như Vịt" },
+    { "letter": "W", "word": "Wow", "emoji": "🌈", "sound": "Chữ vê kép" },
+    { "letter": "X", "word": "Xe", "emoji": "🚗", "sound": "Xờ như Xe" },
+    { "letter": "Y", "word": "Yếm", "emoji": "🍼", "sound": "Y dài" },
+    { "letter": "Z", "word": "Zíc zắc", "emoji": "⚡", "sound": "Chữ dét" }
+  ],
+  "numbers": [
+    { "number": 1, "word": "Một", "object": "🍎", "sound": "Một" },
+    { "number": 2, "word": "Hai", "object": "⭐", "sound": "Hai" },
+    { "number": 3, "word": "Ba", "object": "🐥", "sound": "Ba" },
+    { "number": 4, "word": "Bốn", "object": "🎈", "sound": "Bốn" },
+    { "number": 5, "word": "Năm", "object": "🌸", "sound": "Năm" },
+    { "number": 6, "word": "Sáu", "object": "🍓", "sound": "Sáu" },
+    { "number": 7, "word": "Bảy", "object": "🧸", "sound": "Bảy" },
+    { "number": 8, "word": "Tám", "object": "🦋", "sound": "Tám" },
+    { "number": 9, "word": "Chín", "object": "🚗", "sound": "Chín" },
+    { "number": 10, "word": "Mười", "object": "🍭", "sound": "Mười" }
+  ]
+}
